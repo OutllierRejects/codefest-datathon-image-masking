@@ -1,0 +1,17 @@
+ANONYMIZER BATCH TEST REPORT
+==================================================
+
+Test Date: 2025-08-10 12:23:46
+Total Images: 5
+Successful: 5
+Failed: 0
+Success Rate: 100.0%
+Total Processing Time: 1.91s
+Average Time per Image: 0.38s
+
+DETAILED RESULTS:
+car_street.jpg: Success - 400x300 - 1.83s
+face_group.jpg: Success - 400x300 - 0.02s
+input.jpg: Success - 400x400 - 0.02s
+parking_lot.jpg: Success - 400x300 - 0.02s
+single_person.jpg: Success - 400x300 - 0.03s

@@ -1,0 +1,17 @@
+[project]
+name = "codefest-datathon-image-masking"
+version = "0.1.0"
+description = "Privacy-first image anonymization pipeline with face and license plate detection"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "ultralytics>=8.0.0",
+    "opencv-python>=4.0.0",
+    "fastapi>=0.100.0",
+    "uvicorn[standard]>=0.20.0",
+    "numpy>=1.20.0",
+    "pillow>=9.0.0",
+    "torch>=1.13.0",
+    "huggingface-hub>=0.15.0",
+    "python-multipart>=0.0.6"
+]
